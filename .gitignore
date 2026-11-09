@@ -14,7 +14,7 @@ captures/
 .externalNativeBuild/
 .cxx/
 *.aab
-*.apk
+# This repo hands out Zapparr's APK: not ignored here.
 output-metadata.json
 
 # IntelliJ
