@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "code": 6,
+  "version": "1.5.0",
+  "code": 7,
   "apk": "cablarr.apk",
-  "sha256": "1d1a5c54ad9a6d5e0d6f614c66974e2e3ca1728765f8329a315825fd00f7709c",
-  "size": 4643056,
-  "notes": "Persistent date/time/weather pill in Guide header, 2-way Multi-View Split Screen, Live Sports Hub / Game-Day Center with team logos & local-affiliate mapping, VOD Streaming Hub (quick filter chips, Top 10 hero carousel, clickable Cast row, Skip Intro & Next Episode preview card), one-tap OpenSubtitles download, Pinned Channel Groups & Color-Coded EPG Genres, USB/SMB Timeshift buffer, Network & Stream Diagnostics, zero-stutter stream pre-warming, and per-channel volume offset."
+  "sha256": "b44d423d672bf9ebda8716c6330a83e9783f0f1711f0f61f7fa7ccb227268ae5",
+  "size": 4715292,
+  "notes": "Cablarr 1.5.0: 1-click Mix Channels (Camera/Sports/News/Locals Mix + Save preset), compact 0-9 Cable Number Pad, Apple TV Smart Captions (on rewind & mute), TiVo SlipBack overshoot correction & 1.3x QuickMode, SmartBar habits & Most watched, X1 in-player Channel Schedule Peek, Live Sports Score Ticker + Box Score FanView + Favorite Teams + local-affiliate priority, Pause-screen Cast Strip, +-24h Guide Day Jump, Guide Movies filter, fixed On Demand 4K poster viewport (Top 10 chip/row, 4K/HDR badges, Surprise me), Hide app & Pinned channels on Home, persistent Phone Companion with Multi-View Split, Emby/Jellyfin source, grouped DVR with storage bar, Multi-Box LAN Sync, and TV UI layout polish."
 }
