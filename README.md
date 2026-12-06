@@ -6,6 +6,8 @@ A cable-box style whole-home IPTV, On Demand, DVR, and Camera NVR platform for A
 
 ## What's new in 2.0.5
 
+- **Global Hardware App-Button Remapper & 15 Cablarr-Branded 3D Remotes**: Remap Netflix, YouTube, Disney+, Paramount+, Star, color keys, or any custom remote button (`Settings > System > Remote buttons`, with 1-click **Apply Cablarr 4-button preset** & **Capture any remote button…**), backed by a minimal key-filter AccessibilityService and auto-detected device remote guides (onn G10/4K Pro, Google TV/G10/G20, TiVo Stream 4K & S6A Peanut, G20S Pro BT, DirecTV Gemini, Dish AirTV, Verizon Stream, Formuler/BuzzTV, NVIDIA SHIELD, Xiaomi Mi, Smart TV).
+- **Fast Low-RAM Dispatcharr EPG, Hub Tuner Lease Fix & Unified DVR**: Requests `&days=1`/`&days=2` XMLTV on Dispatcharr with a bounded string pool so 2 GB boxes load huge lineups fast with low heap usage; fixes Hub tuner-lease preemption on Guide-to-player launches; routes *Record now* and *Time slot* recordings through Dispatcharr's DVR when configured.
 - **3-Row TV Home Scaling & Clean Top Bar**: Balanced TV compact tile, card, and scoreboard scaling fits `Cablarr Apps`, `My apps`, and `Right now` (animated Weather, live sports scores, Sports Hub, and On now) comfortably above the bottom `KeyHints` bar with zero vertical or horizontal text cutoff. Top-bar Now Playing strictly checks local audio playback so remote Spotify Connect or paused sessions on other devices never clutter the TV bar.
 - **Full Mobile Touch Video HUD, Deck Swipe & Phone QR Source Setup**: Translucent touch player HUD (`48dp+` targets: Back, Send to TV Follow-Me, PiP, Touch Lock, `−15s`/`Play`/`+15s`, Subtitles, Audio, Mirror, Options, 4 s auto-hide), smooth mobile horizontal deck swipes, non-blocking *Get started with Cablarr* Home onboarding when no sources are configured, and 1-click **Paste from your phone (QR)** inside *Add a source*.
 - **Smooth Guide Fling, Jump to Now, Group Search & Live Status Captions**: Added `OverScroller` touch fling + axis locking on the EPG grid, floating **Jump to Now** pill when scrolled `> 1h` ahead, quick `Filter groups…` search on large lineups, dynamic short-cell padding & marquee program titles, live status captions on Home utility tiles & Settings (`Sources` + `Cablarr Hub`), and consistent touch/TV `KeyHints` across DVR, Details, Guide, On Demand, and Multi-View.
@@ -35,7 +37,7 @@ Cablarr checks here once a day and offers each new version by itself (`Settings 
 
 ## Checksums (SHA-256)
 
-- **2.0.5** (`cablarr.apk` / `cablarr-2.0.5.apk`): `2a82116ee9fe74b3fd07c2fec7a2cb732d3034d9debeb569e87554784c75e939`
+- **2.0.5** (`cablarr.apk` / `cablarr-2.0.5.apk`): `a1f6be47d1cbbdb4af7ff309fee095dd5080ea175618f829b38c39f49c61d60f`
 - **2.0.0** (`cablarr-2.0.0.apk`, retained): `288db9bc921e204e4c6abde60c52ea4f970de5640cd348791e0b25aef6504343`
 - **1.7.0** (`cablarr-1.7.0.apk`, retained): `4e9b935c4d7a3b6da2f8de9fd4d510ec4f9bd0055e5c34b464a421d304584e17`
 - **1.6.0** (`cablarr-1.6.0.apk`, retained): `8bf27e33cb58d6ad7fa47c84547ad25b307cdc0ce75612dfaee6ce76def2fa8d`
