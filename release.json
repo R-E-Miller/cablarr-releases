@@ -1,8 +1,8 @@
 {
-  "version": "2.0.0",
-  "code": 10,
+  "version": "2.0.5",
+  "code": 15,
   "apk": "cablarr.apk",
-  "sha256": "288db9bc921e204e4c6abde60c52ea4f970de5640cd348791e0b25aef6504343",
-  "size": 4930338,
-  "notes": "Cablarr 2.0.0: Whole-Home Multi-Platform Edition. Adds Cablarr Hub whole-home server & unified 3-service Docker Compose stack (Dispatcharr + VOD Organizer + Cablarr Hub) with 1/1 upstream tuner coordination (same-channel sharing, room-named 409 conflict alerts, takeover & 30s preemption heartbeat), Follow-Me TV pause/resume across rooms, Smart Home Motion PiP webhook, Channel Health failover telemetry, Comskip .edl markers, and Desktop-only Server Manager (Windows/Linux/macOS/CablarrOS; flagship mobile >=8GB gate; Android TV strictly client-only). Adds Universal Android TV + Phone/Tablet support (minSdk 24 / Android 7.0+) with single-tap mobile touch UX, compact portrait phone top bar & Settings rail, Android 15/16 edge-to-edge status-bar/cutout insets, clean 2-line stacked SidePanel rows, player brightness/volume touch swipes, Auto-Sizing 1-24 Camera NVR Wall with CH+/- page flipping & pinned doorway camera, Unified Voice Command Router, Cross-Platform 10-Foot Desktop GUI (Windows Media Center, Linux HTPC, macOS, Legacy Core 2 Duo/Pentium mode), and CablarrOS x86_64 live appliance kit."
+  "sha256": "2a82116ee9fe74b3fd07c2fec7a2cb732d3034d9debeb569e87554784c75e939",
+  "size": 5004375,
+  "notes": "Cablarr 2.0.5: Complete v2.0.1-v2.0.5 UI/UX & Platform Polish. Adds balanced 3-row TV Home scaling (Cablarr Apps, My apps, and Right now with animated Weather, live sports scores, Sports Hub, and On now fitting comfortably with zero text cutoff), local-only Now Playing filtering (eliminates remote Spotify Connect / paused background chips), full Mobile Touch Video HUD (Back, Send to TV Follow-Me, PiP, Touch Lock, +/-15s seek, Subtitles, Audio, Mirror, 4s auto-hide), 1-click Paste from your phone (QR) source setup, smooth OverScroller EPG fling & Jump to Now pill + group filter search, non-blocking Home onboarding row, interactive Remote & Touch Shortcuts Guide with animated vector remote and video clips, live status captions on Home tiles & Settings (Sources + Cablarr Hub), Desktop 10-foot geometric spatial focus navigation + Camera Wall previews + .env Configuration Wizard, CablarrOS graphical Wayland cage kiosk shell, mobile horizontal deck swipe, Kids safe mode (PIN-guarded exit), Voice Command execution in Search, and official Cablarr coax-C SVG logo & favicon across Cablarr Hub and Desktop UI."
 }
