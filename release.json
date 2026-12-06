@@ -1,8 +1,8 @@
 {
-  "version": "1.7.0",
-  "code": 9,
+  "version": "2.0.0",
+  "code": 10,
   "apk": "cablarr.apk",
-  "sha256": "4e9b935c4d7a3b6da2f8de9fd4d510ec4f9bd0055e5c34b464a421d304584e17",
-  "size": 4812440,
-  "notes": "Cablarr 1.7.0: Dispatcharr single-stream teardown fix (closes live HTTP TS socket cleanly before next channel, 450 ms fast-zap debounce, 22 s slow-channel startup timeout, 2-retry 2s/5s backoff, zero stealth HEAD probes, versioned User-Agent & dark-logo polish), Built-in Cablarr Applets inside Home Apps (Weather with live temp, Sports Hub, Multi-View, Camera Wall, All Apps Drawer, Quick Controls, Phone Remote, Diagnostics), Bold Live 14-Variant Animated Day/Night Weather Widget with Local Weather Channel auto-tuning + YouTube Music / Media Now Playing Widget + Official League/Team/Network Logos on Home Live Sports, Live YouTube & YouTube Music Search while TV plays in CornerBox + Cross-App Universal Search across installed streaming apps, 360p-to-16K responsive PPI scaling, Top-75 box SoC/RAM auto-tuning (Allwinner/Rockchip/Amlogic/MediaTek/Tegra/Realtek + 1 GB Ultra-Low RAM mode), Cable-Box Guide quick filters (HD/4K, Kids, News) & CC/Audio remote keys, expanded OEM/carrier/budget debloat lists, and hardened R8 obfuscation, release APK integrity check, & Phone Companion LAN security headers."
+  "sha256": "288db9bc921e204e4c6abde60c52ea4f970de5640cd348791e0b25aef6504343",
+  "size": 4930338,
+  "notes": "Cablarr 2.0.0: Whole-Home Multi-Platform Edition. Adds Cablarr Hub whole-home server & unified 3-service Docker Compose stack (Dispatcharr + VOD Organizer + Cablarr Hub) with 1/1 upstream tuner coordination (same-channel sharing, room-named 409 conflict alerts, takeover & 30s preemption heartbeat), Follow-Me TV pause/resume across rooms, Smart Home Motion PiP webhook, Channel Health failover telemetry, Comskip .edl markers, and Desktop-only Server Manager (Windows/Linux/macOS/CablarrOS; flagship mobile >=8GB gate; Android TV strictly client-only). Adds Universal Android TV + Phone/Tablet support (minSdk 24 / Android 7.0+) with single-tap mobile touch UX, compact portrait phone top bar & Settings rail, Android 15/16 edge-to-edge status-bar/cutout insets, clean 2-line stacked SidePanel rows, player brightness/volume touch swipes, Auto-Sizing 1-24 Camera NVR Wall with CH+/- page flipping & pinned doorway camera, Unified Voice Command Router, Cross-Platform 10-Foot Desktop GUI (Windows Media Center, Linux HTPC, macOS, Legacy Core 2 Duo/Pentium mode), and CablarrOS x86_64 live appliance kit."
 }
