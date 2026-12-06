@@ -2,9 +2,9 @@
 
 A cable-box style home screen for Android TV and Google TV: your apps, a live TV guide, an On Demand library, and DVR recordings, in one place.
 
-**Latest: 1.5.0 (`versionCode 7`)** · [Download cablarr.apk](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr.apk) · [Versioned APK (cablarr-1.5.0.apk)](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr-1.5.0.apk)
+**Latest: 1.6.0 (`versionCode 7`)** · [Download cablarr.apk](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr.apk) · [Versioned APK (cablarr-1.6.0.apk)](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr-1.6.0.apk)
 
-## What's new in 1.5.0
+## What's new in 1.6.0
 
 - **On Demand VOD Polish**: Removed the bulky top hero box (fixing poster cutoff on 4K TVs and large text scales), replaced with a sleek `Top 10` quick filter chip + native `Top 10` poster row, crisp `4K` / `HDR` poster pill badges, and a `Surprise me` pick chip.
 - **Sports Local-Affiliate Priority & Favorite Teams**: Boosted US local affiliates (`WOLF`, `WYOU`, `KDKA`, `WBRE`, `WNEP`, etc.) by `+85` over national feeds, plus a `★ Teams` picker pinning favorite teams first across Home, Sports Hub, and the in-player Sports Ticker.
@@ -37,7 +37,7 @@ Cablarr checks here once a day and offers each new version by itself (`Settings 
 
 ## Checksums (SHA-256)
 
-- **1.5.0** (`cablarr.apk` / `cablarr-1.5.0.apk`): `b44d423d672bf9ebda8716c6330a83e9783f0f1711f0f61f7fa7ccb227268ae5`
+- **1.5.0** (`cablarr.apk` / `cablarr-1.5.0.apk`): `8bf27e33cb58d6ad7fa47c84547ad25b307cdc0ce75612dfaee6ce76def2fa8d`
 - **1.4.0** (`cablarr-1.4.0.apk`, retained): `1d1a5c54ad9a6d5e0d6f614c66974e2e3ca1728765f8329a315825fd00f7709c`
 - **1.3.0** (`cablarr-1.3.0.apk`, retained): `1e1eb3574bb541adee504b11312b6f66207c58d82b85eab7a0740109dc5a0f3b`
 - **1.2.0** (`cablarr-1.2.0.apk`, retained): `8e8d67fe9ce655b1f6620d6598eb13bba90de0321415b766680a5906254f9826`
