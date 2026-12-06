@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
-  "code": 8,
+  "version": "1.7.0",
+  "code": 9,
   "apk": "cablarr.apk",
-  "sha256": "8bf27e33cb58d6ad7fa47c84547ad25b307cdc0ce75612dfaee6ce76def2fa8d",
-  "size": 4758700,
-  "notes": "Cablarr 1.6.0: Native Infomir MAG / Stalker / Ministra MAC portal source (Live TV, EPG, VOD & Series), Dish Hopper PrimeTime Anytime nightly local auto-recorder with 7-day rolling expiry & 1-click Record Team Season, TiVo OnePass unified cross-source title screen (Live TV + DVR + Catch-up + VOD/Emby in one view), RAM-gated 4-Way Multi-View Sports Bar / Camera Wall (4 panes on 3 GB+ boxes, safe 2-way + 15s Camera Wall auto-cycle on 2 GB boxes), 12-Hour Weather Glance panel with incoming rain/storm heads-up, Phone Companion Find My TV chime ping, and Live Mirror / Failover Switch badge."
+  "sha256": "4e9b935c4d7a3b6da2f8de9fd4d510ec4f9bd0055e5c34b464a421d304584e17",
+  "size": 4812440,
+  "notes": "Cablarr 1.7.0: Dispatcharr single-stream teardown fix (closes live HTTP TS socket cleanly before next channel, 450 ms fast-zap debounce, 22 s slow-channel startup timeout, 2-retry 2s/5s backoff, zero stealth HEAD probes, versioned User-Agent & dark-logo polish), Built-in Cablarr Applets inside Home Apps (Weather with live temp, Sports Hub, Multi-View, Camera Wall, All Apps Drawer, Quick Controls, Phone Remote, Diagnostics), Bold Live 14-Variant Animated Day/Night Weather Widget with Local Weather Channel auto-tuning + YouTube Music / Media Now Playing Widget + Official League/Team/Network Logos on Home Live Sports, Live YouTube & YouTube Music Search while TV plays in CornerBox + Cross-App Universal Search across installed streaming apps, 360p-to-16K responsive PPI scaling, Top-75 box SoC/RAM auto-tuning (Allwinner/Rockchip/Amlogic/MediaTek/Tegra/Realtek + 1 GB Ultra-Low RAM mode), Cable-Box Guide quick filters (HD/4K, Kids, News) & CC/Audio remote keys, expanded OEM/carrier/budget debloat lists, and hardened R8 obfuscation, release APK integrity check, & Phone Companion LAN security headers."
 }
