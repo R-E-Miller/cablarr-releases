@@ -1,8 +1,8 @@
 {
-  "version": "2.0.5",
-  "code": 15,
+  "version": "3.0.0",
+  "code": 16,
   "apk": "cablarr.apk",
-  "sha256": "a1f6be47d1cbbdb4af7ff309fee095dd5080ea175618f829b38c39f49c61d60f",
-  "size": 5025751,
-  "notes": "Cablarr 2.0.5: Complete v2.0.1-v2.0.5 UI/UX & Platform Polish. Adds global hardware app-button remapping (YouTube, Netflix, Disney+, Paramount+, Star, color keys, plus custom key capture & 1-click Cablarr 4-button preset via key-filter AccessibilityService), Dispatcharr 1-2 day XMLTV window & bounded string pool for fast low-RAM EPG loading, Dispatcharr DVR routing for Record now & Time slots, Hub tuner-lease stability fix, balanced 3-row TV Home scaling, local-only Now Playing filtering, full Mobile Touch Video HUD, 1-click Paste from your phone (QR) source setup, smooth OverScroller EPG fling & Jump to Now pill + group filter search, interactive Remote & Touch Shortcuts Guide with 15 Cablarr-branded 3D studio remotes, Desktop 10-foot spatial navigation, CablarrOS graphical kiosk, Kids safe mode, and Voice Command execution."
+  "sha256": "6c7ba7564bdc5731c5e529ec6675a6fcf84c475cf64020bd8f72959a5c9690b9",
+  "size": 5109867,
+  "notes": "Cablarr 3.0.0: Major performance, smart-home, cloud portal, and hardware release. Adds 2 GB RAM UI and large-library Search/VOD speedups, live Hardware HUD, Senior 4-tile Kiosk, HDMI input switcher and pinned deep-link shortcuts, On TV Wake launcher, hardware-backed device IDs, white-label branding and QR support cards, Guides & Tips built-in app, TiVo Stream 4K remote mapping and locked-launcher override, Cloud Portal and Fleet MDM encrypted config sync, Smart Home camera motion alert banners over live TV, bidirectional Whole-Home Room Sync, on-demand Stream Stats HUD, and first-run onboarding."
 }
