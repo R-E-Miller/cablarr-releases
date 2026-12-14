@@ -1,8 +1,9 @@
 {
-  "version": "3.0.0",
-  "code": 16,
+  "version": "4.0.0",
+  "name": "4.0.0",
+  "code": 40,
   "apk": "cablarr.apk",
-  "sha256": "6c7ba7564bdc5731c5e529ec6675a6fcf84c475cf64020bd8f72959a5c9690b9",
-  "size": 5109867,
-  "notes": "Cablarr 3.0.0: Major performance, smart-home, cloud portal, and hardware release. Adds 2 GB RAM UI and large-library Search/VOD speedups, live Hardware HUD, Senior 4-tile Kiosk, HDMI input switcher and pinned deep-link shortcuts, On TV Wake launcher, hardware-backed device IDs, white-label branding and QR support cards, Guides & Tips built-in app, TiVo Stream 4K remote mapping and locked-launcher override, Cloud Portal and Fleet MDM encrypted config sync, Smart Home camera motion alert banners over live TV, bidirectional Whole-Home Room Sync, on-demand Stream Stats HUD, and first-run onboarding."
+  "sha256": "02ce9e2ead448c41e836eb80e836b36264282d1861d7a4967cc4021ce5713480",
+  "size": 5412057,
+  "notes": "Cablarr 4.0.0: Official tv.cablarr package rename with automatic first-start settings handover, 2 GB RAM zero-buffering playback (32 MB forward buffer, chunkless HLS prep, external HLS keep-alive, 4.5 s live edge), 9 long-session OOM/stability fixes, instant reboot FeedCache + Wi-Fi auto-retry, universal Movies | Series | XXX On Demand tab, optional Free EPG fallback for non-Dispatcharr sources, automatic weekly local + Cablarr Hub backups, Cablarr Hub 4.0.0 (Now Playing, Rename Device, Box Backups), and Android 14 Device Owner hardening."
 }
