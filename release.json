@@ -1,9 +1,6 @@
 {
-  "version": "4.0.0",
-  "name": "4.0.0",
-  "code": 40,
-  "apk": "cablarr.apk",
-  "sha256": "02ce9e2ead448c41e836eb80e836b36264282d1861d7a4967cc4021ce5713480",
-  "size": 5412057,
-  "notes": "Cablarr 4.0.0: Official tv.cablarr package rename with automatic first-start settings handover, 2 GB RAM zero-buffering playback (32 MB forward buffer, chunkless HLS prep, external HLS keep-alive, 4.5 s live edge), 9 long-session OOM/stability fixes, instant reboot FeedCache + Wi-Fi auto-retry, universal Movies | Series | XXX On Demand tab, optional Free EPG fallback for non-Dispatcharr sources, automatic weekly local + Cablarr Hub backups, Cablarr Hub 4.0.0 (Now Playing, Rename Device, Box Backups), and Android 14 Device Owner hardening."
+  "versionCode": 40,
+  "versionName": "4.0.0",
+  "url": "https://github.com/R-E-Miller/cablarr-releases/releases/download/v4.0.0/cablarr-4.0.0.apk",
+  "sha256": "02f9be48024e4e840cea789c09391deb340d3a83eddb0cba1171af5524b3312e"
 }
