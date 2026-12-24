@@ -2,7 +2,15 @@
 
 A cable-box style whole-home IPTV, On Demand, DVR, and Camera NVR platform for Android TV, Google TV, Android Phones/Tablets (`Android 7.0+`), Windows Media Center, Linux HTPC, macOS, and CablarrOS.
 
-**Latest: 4.0.0 (`versionCode 40`)** · [Download cablarr.apk](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr.apk) · [Versioned APK (cablarr-4.0.0.apk)](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr-4.0.0.apk)
+**Latest: 4.1.0 (`versionCode 43`)** · [Download cablarr.apk](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr.apk) · [Versioned APK (cablarr-4.1.0.apk)](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr-4.1.0.apk)
+
+## What's new in 4.1.0
+
+- **Playback Watchdog & Reconnect Stability**: Gates the freeze watchdog and revive loop to on-screen playback (`Tuner.onScreen()`), eliminating background re-tune storms when a TV sleeps or switches inputs, adds `2 s → 5 s` backoff between retries, and logs explicit `CablarrPlay` disconnect reasons.
+- **Live Loading Progress & Faster Guide Startup**: Adds live progress bars, source counters (`N of M sources`), and an expandable masked details log (`LoadProgress` / `LoadPanel`) across Guide, On Demand, and Game Day Center; refreshes stale caches automatically after app updates (`FeedCache.savedAt()`), saves reliably on 1–2 GB boxes (`12 MB` headroom), runs shared free guides in a single pass across all sources (`XcClient.fillFreeGuides`), speeds up channel arrange 5× with O(N) `Arrange.inOrder` + zero-regex `regionOf` + cached `cleanName`/`Duplicates`/`LineupPreset`, and fetches sports leagues in parallel with US channels matched first.
+- **Universal Quick Tools & Polished Navigation**: Promotes `Refresh`, `Restart`, `Free Memory`, and `Wi-Fi` tiles under `Cablarr Apps` to all builds, keeps `Left` inside the Guide group list instead of jumping to Home, makes `Option.ADULT` family-safe (`Off`) by default, and polishes the dark-glass Phone Remote web companion UI.
+- **Mobile & Tablet Experience**: Adds a native bottom navigation bar (`Home | Guide | On Demand | DVR`) on phones and portrait tablets, Android 15/16 edge-to-edge system bar & cutout insets, and a wider `136 dp` phone Guide channel column.
+- **ADB Maintenance Overlay & Remote Lock**: Adds a DUMP-permissioned maintenance overlay (`MaintenanceActivity` + `tools/tv_announce.py`) that pauses physical remote input and announces maintenance via TTS while allowing scripted ADB updates.
 
 ## What's new in 4.0.0
 
@@ -25,6 +33,7 @@ Cablarr checks here once a day and offers each new version by itself (`Settings 
 
 ## Previous Releases (Retained)
 
+- **4.0.0** · [Download cablarr-4.0.0.apk](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr-4.0.0.apk)
 - **3.0.0** · [Download cablarr-3.0.0.apk](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr-3.0.0.apk)
 - **2.0.5** · [Download cablarr-2.0.5.apk](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr-2.0.5.apk)
 - **2.0.0** · [Download cablarr-2.0.0.apk](https://github.com/R-E-Miller/cablarr-releases/raw/main/cablarr-2.0.0.apk)
@@ -38,7 +47,8 @@ Cablarr checks here once a day and offers each new version by itself (`Settings 
 
 ## Checksums (SHA-256)
 
-- **4.0.0** (`cablarr.apk` / `cablarr-4.0.0.apk`): `02ce9e2ead448c41e836eb80e836b36264282d1861d7a4967cc4021ce5713480`
+- **4.1.0** (`cablarr.apk` / `cablarr-4.1.0.apk`): `6e9b80b995348598c5ccf0a1d43342d16847f60e502accafd8f7f7506b12bfed`
+- **4.0.0** (`cablarr-4.0.0.apk`, retained): `02f9be48024e4e840cea789c09391deb340d3a83eddb0cba1171af5524b3312e`
 - **3.0.0** (`cablarr-3.0.0.apk`, retained): `6c7ba7564bdc5731c5e529ec6675a6fcf84c475cf64020bd8f72959a5c9690b9`
 - **2.0.5** (`cablarr-2.0.5.apk`, retained): `a1f6be47d1cbbdb4af7ff309fee095dd5080ea175618f829b38c39f49c61d60f`
 - **2.0.0** (`cablarr-2.0.0.apk`, retained): `288db9bc921e204e4c6abde60c52ea4f970de5640cd348791e0b25aef6504343`
